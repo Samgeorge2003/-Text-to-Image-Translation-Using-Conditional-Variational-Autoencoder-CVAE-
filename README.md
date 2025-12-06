@@ -1,4 +1,4 @@
-# -Text-to-Image Translation Using Conditional Variational Autoencoder (CVAE)
+# Text to Image Translation Using Conditional Variational Autoencoder (CVAE)
 
 Objective: To implement a CVAE, train it on a dataset of your choice (e.g., MNIST, Fashion
 MNIST, or a dataset of images with associated attributes), and generate new data points 
